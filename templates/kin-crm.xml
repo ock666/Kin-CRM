@@ -1,6 +1,6 @@
 <Container version="2">
   <Name>Kin-CRM</Name>
-  <Repository>skyej/kin-crm:latest</Repository>
+  <Repository>ghcr.io/ock666/kin-crm:latest</Repository>
   <Registry>https://hub.docker.com/r/skyej/kin-crm</Registry>
   <Network>bridge</Network>
 
