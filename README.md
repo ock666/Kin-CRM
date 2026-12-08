@@ -474,7 +474,7 @@ Project Link: [https://github.com/ock666/Kin-CRM](https://github.com/ock666/Kin-
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
-
+Copyright (C) 2026 Skye (ock666) — Kin-CRM
 
 <!-- ACKNOWLEDGMENTS -->
 ## Acknowledgments
@@ -503,3 +503,4 @@ Project Link: [https://github.com/ock666/Kin-CRM](https://github.com/ock666/Kin-
 [issues-url]: https://github.com/ock666/Kin-CRM/issues
 [license-shield]: https://img.shields.io/github/license/ock666/Kin-CRM?style=for-the-badge
 [license-url]: https://github.com/ock666/Kin-CRM/blob/main/LICENSE.txt
+
